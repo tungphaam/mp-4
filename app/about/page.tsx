@@ -14,9 +14,8 @@ export default function AboutPage() {
 
             <ul className="list-disc ml-6 space-y-2">
                 <li>Server-side API routes are used to keep the API key <strong>hidden</strong>.</li>
-                <li>Movie data is fetched securely from <code>/api/movies</code> instead of exposing the key in the browser.</li>
+                <li>Movie data is fetched securely in the browser.</li>
                 <li>The app is fully client-side interactive using React hooks.</li>
-                <li>Environment variables are stored in <code>.env.local</code>.</li>
             </ul>
 
             <p className="mt-6 text-gray-500">
